@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Drop shadow under brushed silver body -->
+    <path
+        android:fillAlpha="0.45"
+        android:fillColor="#000000"
+        android:pathData="M29,37 L79,37 Q85,37 85,43 L85,73 Q85,79 79,79 L29,79 Q23,79 23,73 L23,43 Q23,37 29,37 Z" />
+
+    <!-- Top shutter button nub -->
+    <path
+        android:fillColor="#D4DCE8"
+        android:pathData="M67,31 L77,31 Q79,31 79,33 L79,35 L67,35 Z" />
+
+    <!-- Brushed Silver / Titanium 2012 compact camera body -->
+    <path android:pathData="M28,35 L80,35 Q85,35 85,40 L85,70 Q85,75 80,75 L28,75 Q23,75 23,70 L23,40 Q23,35 28,35 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="85"
+                android:endY="75"
+                android:startX="23"
+                android:startY="35"
+                android:type="linear">
+                <item
+                    android:color="#FFE6ECF5"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFB8C4D6"
+                    android:offset="0.52" />
+                <item
+                    android:color="#FF8694A8"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Anodized top accent bar -->
+    <path
+        android:fillAlpha="0.32"
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,35 L80,35 Q84,35 84.8,38.5 L23.2,38.5 Q24,35 28,35 Z" />
+
+    <!-- Subtle dark left grip strip -->
+    <path
+        android:fillAlpha="0.22"
+        android:fillColor="#111827"
+        android:pathData="M26,40 L28,40 L28,70 L26,70 Q24,70 24,68 L24,42 Q24,40 26,40 Z" />
+
+    <!-- Xenon Flash Window -->
+    <path
+        android:fillColor="#1A202C"
+        android:pathData="M65,41 L78,41 Q80,41 80,43 L80,47 Q80,49 78,49 L65,49 Q63,49 63,47 L63,43 Q63,41 65,41 Z" />
+    <path android:pathData="M65.6,42 L77.4,42 Q78.8,42 78.8,43.4 L78.8,46.6 Q78.8,48 77.4,48 L65.6,48 Q64.2,48 64.2,46.6 L64.2,43.4 Q64.2,42 65.6,42 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="78.8"
+                android:endY="48"
+                android:startX="64.2"
+                android:startY="42"
+                android:type="linear">
+                <item
+                    android:color="#FFFFF7ED"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FFFFB04D"
+                    android:offset="0.55" />
+                <item
+                    android:color="#FFFF7A18"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Self-timer LED & Mic dot -->
+    <path
+        android:fillColor="#EF4444"
+        android:pathData="M59.5,43 A1.6,1.6 0 1,1 59.49,43 Z" />
+    <path
+        android:fillColor="#334155"
+        android:pathData="M71.5,53.5 A1.2,1.2 0 1,1 71.49,53.5 Z" />
+
+    <!-- Protruding Outer Chrome Lens Ring (center-left at 47, 56) -->
+    <path android:pathData="M47,38 A18,18 0 1,1 46.99,38 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="63"
+                android:endY="72"
+                android:startX="31"
+                android:startY="40"
+                android:type="linear">
+                <item
+                    android:color="#FFF8FAFC"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF94A3B8"
+                    android:offset="0.6" />
+                <item
+                    android:color="#FF475569"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Inner Matte Black Telescoping Barrel -->
+    <path
+        android:fillColor="#111622"
+        android:pathData="M47,41 A15,15 0 1,1 46.99,41 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M47,43.2 A12.8,12.8 0 1,1 46.99,43.2 Z"
+        android:strokeColor="#334155"
+        android:strokeWidth="0.9" />
+
+    <!-- Multi-Coated Cobalt-Cyan Glass Element -->
+    <path android:pathData="M47,45.5 A10.5,10.5 0 1,1 46.99,45.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="43.5"
+                android:centerY="52"
+                android:gradientRadius="14"
+                android:type="radial">
+                <item
+                    android:color="#FF5CE1E6"
+                    android:offset="0.0" />
+                <item
+                    android:color="#FF2563EB"
+                    android:offset="0.52" />
+                <item
+                    android:color="#FF0B132B"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- 6-Blade Iris Core -->
+    <path
+        android:fillAlpha="0.85"
+        android:fillColor="#060913"
+        android:pathData="M47,50.8 L51.5,53.4 L51.5,58.6 L47,61.2 L42.5,58.6 L42.5,53.4 Z" />
+
+    <!-- Specular Glass Arc & Catchlight -->
+    <path
+        android:fillAlpha="0.72"
+        android:fillColor="#E0F2FE"
+        android:pathData="M40.5,48.5 A8.5,8.5 0 0,1 51.5,47.8 A6.8,6.8 0 0,0 41.5,51.2 Z" />
+    <path
+        android:fillAlpha="0.9"
+        android:fillColor="#FFFFFF"
+        android:pathData="M51.2,59.5 A1.4,1.4 0 1,1 51.19,59.5 Z" />
+
+    <!-- Subtle CyberFusion cyan accent dot badge -->
+    <path
+        android:fillColor="#5CE1E6"
+        android:pathData="M75,67 A2.2,2.2 0 1,1 74.99,67 Z" />
+</vector>

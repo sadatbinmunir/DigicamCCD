@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SilverCCD</string>
+    <string name="shortcut_flash_short">Flash</string>
+    <string name="shortcut_flash_long">Flash Night</string>
+    <string name="shortcut_cyberfusion_short">Portrait</string>
+    <string name="shortcut_cyberfusion_long">CyberFusion Portrait</string>
+    <string name="shortcut_selfie_gel_short">Selfie Gel</string>
+    <string name="shortcut_selfie_gel_long">Selfie Gel</string>
+    <string name="shortcut_retro_240p_short">240p Retro</string>
+    <string name="shortcut_retro_240p_long">240p Retro Cam</string>
+</resources>

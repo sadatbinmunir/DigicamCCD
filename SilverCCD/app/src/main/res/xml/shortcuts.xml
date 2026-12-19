@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="preset_flash"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_flash_short"
+        android:shortcutLongLabel="@string/shortcut_flash_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.silverccd.camera"
+            android:targetClass="com.silverccd.camera.MainActivity">
+            <extra
+                android:name="silverccd_launch_preset"
+                android:value="flash" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="preset_cyberfusion"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_cyberfusion_short"
+        android:shortcutLongLabel="@string/shortcut_cyberfusion_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.silverccd.camera"
+            android:targetClass="com.silverccd.camera.MainActivity">
+            <extra
+                android:name="silverccd_launch_preset"
+                android:value="cyberfusion" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="preset_selfie_gel"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_selfie_gel_short"
+        android:shortcutLongLabel="@string/shortcut_selfie_gel_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.silverccd.camera"
+            android:targetClass="com.silverccd.camera.MainActivity">
+            <extra
+                android:name="silverccd_launch_preset"
+                android:value="selfie_gel" />
+        </intent>
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="preset_retro_240p"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_retro_240p_short"
+        android:shortcutLongLabel="@string/shortcut_retro_240p_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.silverccd.camera"
+            android:targetClass="com.silverccd.camera.MainActivity">
+            <extra
+                android:name="silverccd_launch_preset"
+                android:value="retro_240p" />
+        </intent>
+    </shortcut>
+</shortcuts>

@@ -1,0 +1,25 @@
+# Android / Gradle build outputs
+.gradle/
+**/build/
+**/.gradle/
+SilverCCD/local.properties
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# IDE & OS metadata
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Built packages & signing keys (upload APKs via GitHub Releases, never commit secrets)
+apk/
+*.apk
+*.ap_
+*.aab
+*.jks
+*.keystore
+signing.properties
